@@ -1,0 +1,4 @@
+interface:
+  display_name: "User Journey PRD Writer"
+  short_description: "Turn user journeys into feature-level PRD requirements."
+  default_prompt: "Use $user-journey-prd-writer to interview me one question at a time and produce a feature-level PRD (not a schedule)."
