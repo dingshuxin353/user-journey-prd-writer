@@ -23,21 +23,20 @@
 
 ### Claude Code
 
-将 `.claude/` 目录复制到你的项目根目录下：
+将整个仓库克隆或下载后，复制到你项目的 `.claude/skills/` 目录下：
 
 ```bash
-cp -r .claude/ /path/to/your-project/.claude/
+git clone https://github.com/dingshuxin353/user-journey-prd-writer.git
+cp -r user-journey-prd-writer /path/to/your-project/.claude/skills/
 ```
-
-然后在项目中使用 Claude Code 即可触发。
 
 ### Codex CLI
 
-将 `agents/openai.yaml` 复制到你的 Codex 配置目录：
+将仓库克隆后，把 `agents/openai.yaml` 复制到你的 Codex 配置目录：
 
 ```bash
-cp .claude/skills/user-journey-prd-writer/agents/openai.yaml \
-   /path/to/your-codex-config/
+git clone https://github.com/dingshuxin353/user-journey-prd-writer.git
+cp user-journey-prd-writer/agents/openai.yaml /path/to/your-codex-config/
 ```
 
 具体路径取决于你的 Codex CLI 配置方式，请参考 [Codex 文档](https://github.com/openai/codex)。
@@ -84,17 +83,15 @@ Skill 会自动激活，开始逐问逐答的引导流程。
 ## 项目结构
 
 ```
-.claude/
-└── skills/
-    └── user-journey-prd-writer/
-        ├── SKILL.md                          # Skill 主定义
-        ├── agents/
-        │   └── openai.yaml                   # Codex CLI agent 配置
-        └── references/
-            ├── journey-question-flow.md      # 用户旅程提问流
-            └── prd-output-template.md        # PRD 输出模板
-examples/
-└── 拜年短信生成APP-PRD.md                     # 实际产出示例
+user-journey-prd-writer/
+├── SKILL.md                          # Skill 主定义
+├── agents/
+│   └── openai.yaml                   # Codex CLI agent 配置
+├── references/
+│   ├── journey-question-flow.md      # 用户旅程提问流
+│   └── prd-output-template.md        # PRD 输出模板
+└── examples/
+    └── 拜年短信生成APP-PRD.md         # 实际产出示例
 ```
 
 ## 自定义
